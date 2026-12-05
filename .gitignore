@@ -1,0 +1,40 @@
+# Ambientes virtuais
+.venv/
+.venv-convert/
+venv/
+
+# Modelos e ferramentas compiladas
+models/
+vendor/
+*.gguf
+
+# Resultados locais
+outputs/
+
+# Datasets locais
+data/
+datasets/
+
+# Arquivos compactados (os resultados vão descompactados em resultados/)
+*.zip
+*.tar
+*.gz
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+# Artefatos de compilação do LaTeX
+artigo/*.aux
+artigo/*.log
+artigo/*.out
+artigo/*.bbl
+artigo/*.blg
+artigo/*.fls
+artigo/*.fdb_latexmk
+artigo/figuras/*.png
